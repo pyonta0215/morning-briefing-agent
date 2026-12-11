@@ -28,7 +28,7 @@
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^24",
     "aws-cdk": "^2.1138.0",
-    "aws-cdk-lib": "^2.244.0",
+    "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.5.1",
     "esbuild": "^0.28.2",
     "tsx": "^4.21.0",
